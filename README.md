@@ -1,19 +1,65 @@
-# Talent Market Scout Agent
+<div align="center">
 
+# 🔎 Talent Market Scout Agent
+
+**An AI agent that researches a hiring market from real job postings and writes an evidence-backed brief, asking you questions when your request is unclear.**
+
+[![Live demo](https://img.shields.io/badge/Live_demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://talent-market-scout-agent7.streamlit.app/)
 [![tests](https://github.com/girija1093-ui/talent-market-scout-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/girija1093-ui/talent-market-scout-agent/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.12-blue)
+![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-agent-1f4e8c)
+![LangChain](https://img.shields.io/badge/LangChain-tools-2e7d32)
+![Gemini](https://img.shields.io/badge/Google_Gemini-LLM-4285F4?logo=google&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
-A human-in-the-loop AI agent that turns a hiring request such as
-*"Find the talent market for Data Scientists in Pune, entry-level, onsite, INR"*
-into an **evidence-backed talent-market brief**: demand, compensation, skills,
-confidence-tagged insights, recommendations and a hiring outlook, built from
-**real job postings**.
+**[Try the live app →](https://talent-market-scout-agent7.streamlit.app/)** · Password
+:Password@1234)
 
-Built with **LangGraph**, **LangChain**, **Google Gemini**, the **Adzuna Jobs API** and **Streamlit**.
+</div>
 
-**Live demo:** *(link added after deployment; access password available on request)*
+<!-- SCREENSHOT: save a screenshot of the app as docs/demo.png, then delete this comment line and the two below -->
+<!--
+![Talent Market Scout Agent: brief with confidence-tagged insights](docs/demo.png)
+-->
+
+---
+
+## In 30 seconds
+
+You type: **"Engineer jobs in Texas"**
+
+1. 🤔 The agent notices the request is ambiguous and **pauses to ask**: *Which kind of engineer? The whole state or one city?*
+2. ⏯️ You answer *"Software Engineer"* and *"Austin"*; it **resumes the same run** (LangGraph `interrupt()` + checkpointer).
+3. 🔍 Gemini **decides which job searches to run** through a LangChain tool that calls the Adzuna Jobs API.
+4. 🧹 It **removes duplicates and off-target postings**, and **broadens the search** (at most twice) if there aren't enough.
+5. 📊 It computes **demand, salary ranges and in-demand skills in Python**, never in the LLM.
+6. 📝 It writes a brief in which **every insight has a confidence level and links to the real postings** behind it, and a validator rejects any number the AI didn't get from the data.
+
+### What a real run looks like (live data, December 2026)
+
+| Request | Postings fetched → relevant | Highlights from the brief |
+|---|---|---|
+| Data Analyst, Bangalore | 226 → **39** (90 duplicates, 97 off-target removed) | Broadened once ("fetched deeper"); only 10% of postings disclose pay, so the brief **declines to invent a salary band** |
+| Software Engineer, Austin (after the clarification pause) | 87 → **44** | Median employer-stated salary **$153,000** (n=17), kept separate from Adzuna's *estimated* salaries (median $138,061) |
+| Actuarial Analyst, Pune | 0 in Pune → widened to Maharashtra | Honest small-sample warning instead of overconfident claims |
+
+Full sample outputs (`brief.json`, `brief.md`, `run_notes.md`) are in [`samples/`](samples/).
+
+---
+
+## Engineering highlights
+
+| | |
+|---|---|
+| **Agent design** | 11-node LangGraph `StateGraph` with a typed state and **3 explicit decisions**: request clear? · enough postings? · brief valid? |
+| **Human-in-the-loop** | `interrupt()` + `InMemorySaver` + a `thread_id` per request; works in both the CLI and the Streamlit UI, without re-running work on page reloads |
+| **Real tool calling** | The jobs API is a LangChain `@tool` bound to Gemini; **every model-proposed call is validated** before an HTTP request is made |
+| **Trustworthy output** | All statistics are computed in pandas; Pydantic-validated report; any number in the LLM's text that isn't in the data is **rejected → retried → deterministic fallback** |
+| **Resilience** | Exponential backoff + `Retry-After` for 429/5xx, no retries on bad credentials, a per-run API call cap, automatic **fallback LLM** when Gemini is overloaded |
+| **Tested** | **104 offline tests** (fake LLM, fake HTTP, headless Streamlit `AppTest`) run on every push by **GitHub Actions** |
+| **Found in live testing, fixed with regression tests** | A model outage that reset the search country; a page-size cap mistaken for "no jobs"; loose title matching; inflated demand counts |
+
+**Stack:** Python · LangGraph · LangChain · Google Gemini · Adzuna Jobs API · Pydantic · pandas · Streamlit · Altair · pytest · GitHub Actions
 
 ---
 
@@ -174,6 +220,9 @@ pytest
 
 ## Deploying (Streamlit Community Cloud, free)
 
+The live demo runs this way: **https://talent-market-scout-agent7.streamlit.app/**
+
+
 1. Push the repo to GitHub (public).
 2. Go to https://share.streamlit.io → **Create app** → pick the repo, branch `main` and the file `app.py`.
 3. **Advanced settings** → Python **3.12** → paste the secrets (TOML):
@@ -273,4 +322,4 @@ samples/            two sample runs
 
 ## License
 
-MIT - see [LICENSE](LICENSE). Design notes: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+MIT - see [LICENSE](LICENSE). Design notes: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).<img width="1862" height="782" alt="image" src="https://github.com/user-attachments/assets/49c69c85-b4de-4c83-be9b-782bd5fce6c7" />
