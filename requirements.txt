@@ -1,0 +1,28 @@
+# Talent Market Scout Agent - pinned dependencies (verified to install together on 2026-12-12)
+# Python 3.11+ required (3.12 recommended)
+
+# --- Agent frameworks ---
+langgraph==1.3.3
+langgraph-checkpoint==4.3.2
+langchain==1.6.0
+langchain-core==1.9.4
+
+# --- Gemini (official LangChain integration) ---
+langchain-google-genai==4.6.0
+google-genai==3.9.0
+
+# --- Data validation, HTTP, config ---
+pydantic==2.14.4
+requests==2.34.2
+python-dotenv==1.2.4
+
+# --- Analysis ---
+pandas==3.1.2
+numpy==2.5.5
+
+# --- Frontend ---
+streamlit==1.68.0
+altair==6.4.0          # charts in app.py (also a streamlit dependency)
+
+# --- Testing ---
+pytest==9.2.0
