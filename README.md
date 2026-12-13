@@ -13,7 +13,7 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 **[Try the live app →](https://talent-market-scout-agent7.streamlit.app/)** · Password
-: Password@1234)
+:Password@1234)
 
 </div>
 
