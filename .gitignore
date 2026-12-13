@@ -1,0 +1,36 @@
+# --- Secrets: NEVER commit ---
+.env
+.env.*
+!.env.example
+
+# --- Private documents and personal notes (never committed) ---
+*.pdf
+tracking/
+notes/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Run outputs (sample runs go in samples/, which IS committed) ---
+outputs/
+logs/
+*.log
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Streamlit local secrets ---
+.streamlit/secrets.toml

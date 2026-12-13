@@ -1,0 +1,537 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin",
+  "country_code": "us",
+  "seniority": "any",
+  "work_mode": "any",
+  "summary": "In the last 30 days, 52 unique relevant postings were found in Austin, with 50 of them posted in the last 14 days. Demand is high with 39 distinct employers hiring.",
+  "demand": {
+    "unique_relevant_postings": 52,
+    "recency": {
+      "last 14 days": 50,
+      "15-30 days": 2
+    },
+    "postings_by_week": {
+      "2026-11-16": 1,
+      "2026-11-23": 2,
+      "2026-11-30": 3,
+      "2026-12-07": 46
+    },
+    "top_employers": [
+      {
+        "employer": "Charles Schwab",
+        "postings": 5
+      },
+      {
+        "employer": "Oracle",
+        "postings": 4
+      },
+      {
+        "employer": "Visa",
+        "postings": 4
+      },
+      {
+        "employer": "Elastic",
+        "postings": 3
+      },
+      {
+        "employer": "Capital One",
+        "postings": 2
+      },
+      {
+        "employer": "Amazon",
+        "postings": 1
+      },
+      {
+        "employer": "DataAnnotation",
+        "postings": 1
+      },
+      {
+        "employer": "Braze",
+        "postings": 1
+      },
+      {
+        "employer": "T1 Energy",
+        "postings": 1
+      },
+      {
+        "employer": "Ivanti",
+        "postings": 1
+      }
+    ],
+    "distinct_employers": 39,
+    "top_titles": [
+      {
+        "title": "Software Developer 3",
+        "postings": 2
+      },
+      {
+        "title": "Java Developer",
+        "postings": 2
+      },
+      {
+        "title": "Staff Software Engineer",
+        "postings": 1
+      },
+      {
+        "title": "Sr. Software Development Engineer, Agentic AI",
+        "postings": 1
+      },
+      {
+        "title": "Frontend Engineer (part-time work from home) - AI Trainer",
+        "postings": 1
+      },
+      {
+        "title": "Software Developer 2",
+        "postings": 1
+      },
+      {
+        "title": "Senior Software Engineer I, Product Partnerships",
+        "postings": 1
+      },
+      {
+        "title": "Staff Software Engineer, Enterprise Infrastructure",
+        "postings": 1
+      },
+      {
+        "title": "Full-Stack Web Developer",
+        "postings": 1
+      },
+      {
+        "title": "Frontend Web Developer (React)",
+        "postings": 1
+      }
+    ],
+    "work_modes": {
+      "not stated": 34,
+      "remote": 7,
+      "onsite": 7,
+      "hybrid": 4
+    },
+    "confidence": "High"
+  },
+  "compensation": {
+    "basis": "employer_stated",
+    "currency": "USD",
+    "pay_period": "annual",
+    "median": 168750,
+    "p25": 152675,
+    "p75": 193700,
+    "lowest_midpoint": 103000,
+    "highest_midpoint": 520000,
+    "salary_records_used": 20,
+    "employer_stated_records": 20,
+    "predicted_records": 32,
+    "disclosure_pct": 38.5,
+    "confidence": "Medium",
+    "notes": []
+  },
+  "skills": {
+    "postings_analysed": 52,
+    "postings_with_description": 52,
+    "top_skills": [
+      {
+        "skill": "Java",
+        "count": 5,
+        "pct": 9.6,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000565408",
+          "6000301951",
+          "6000572631",
+          "5997954689",
+          "5999247465"
+        ]
+      },
+      {
+        "skill": ".NET",
+        "count": 3,
+        "pct": 5.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000450672",
+          "5996249562",
+          "5996234539"
+        ]
+      },
+      {
+        "skill": "Microservices",
+        "count": 3,
+        "pct": 5.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000301951",
+          "5997954689",
+          "5994795629"
+        ]
+      },
+      {
+        "skill": "Python",
+        "count": 3,
+        "pct": 5.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000567834",
+          "5994795629",
+          "5994557025"
+        ]
+      },
+      {
+        "skill": "React",
+        "count": 3,
+        "pct": 5.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000585309",
+          "6000301951",
+          "5997954689"
+        ]
+      },
+      {
+        "skill": "SQL",
+        "count": 3,
+        "pct": 5.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000450672",
+          "6000301951",
+          "6000567834"
+        ]
+      },
+      {
+        "skill": "Angular",
+        "count": 2,
+        "pct": 3.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5996890207",
+          "5996249562"
+        ]
+      },
+      {
+        "skill": "Generative AI",
+        "count": 2,
+        "pct": 3.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000452337",
+          "5997954687"
+        ]
+      },
+      {
+        "skill": "Machine Learning",
+        "count": 2,
+        "pct": 3.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000759450",
+          "5996247174"
+        ]
+      },
+      {
+        "skill": "Salesforce",
+        "count": 2,
+        "pct": 3.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000676784",
+          "6000569973"
+        ]
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 2,
+        "pct": 3.8,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000301951",
+          "5997954689"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "count": 1,
+        "pct": 1.9,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000646528"
+        ]
+      }
+    ],
+    "model_suggested_skills": [],
+    "confidence": "Medium"
+  },
+  "insights": [
+    {
+      "fact_id": "F_VOLUME",
+      "finding": "There were 52 unique relevant postings found in Austin in the last 30 days, with 50 of them posted in the last 14 days.",
+      "confidence": "High",
+      "supporting_postings": 52,
+      "evidence": [
+        {
+          "job_id": "6001012042",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/6001012042?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T05:35:34Z"
+        },
+        {
+          "job_id": "6000995570",
+          "title": "Staff Software Engineer",
+          "company": "Visa",
+          "url": "https://www.adzuna.com/details/6000995570?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T05:27:52Z"
+        },
+        {
+          "job_id": "6000935031",
+          "title": "Sr. Software Development Engineer, Agentic AI",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/land/ad/6000935031?se=7ME-Mh_28RGMPLAtI2LX9g&utm_medium=api&utm_source=28df81ef&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2",
+          "posted": "2026-12-12T03:50:27Z"
+        },
+        {
+          "job_id": "6000759450",
+          "title": "Frontend Engineer (part-time work from home) - AI Trainer",
+          "company": "DataAnnotation",
+          "url": "https://www.adzuna.com/land/ad/6000759450?se=7ME-Mh_28RGMPLAtI2LX9g&utm_medium=api&utm_source=28df81ef&v=8ED24032171FD5CA00D336B38A5FDD5AAB695C2E",
+          "posted": "2026-12-12T01:56:37Z"
+        },
+        {
+          "job_id": "6000755865",
+          "title": "Software Developer 2",
+          "company": "Oracle Corporation",
+          "url": "https://www.adzuna.com/land/ad/6000755865?se=7ME-Mh_28RGMPLAtI2LX9g&utm_medium=api&utm_source=28df81ef&v=9D29491748BDC871D76844ABB1CE234CB380871B",
+          "posted": "2026-12-12T01:46:37Z"
+        }
+      ],
+      "caveat": "Posting counts reflect employer demand, not candidate supply."
+    },
+    {
+      "fact_id": "F_SALARY",
+      "finding": "The median employer-stated salary is 168,750 USD per year, with the middle 50% between 152,675 and 193,700 USD based on 20 samples.",
+      "confidence": "Medium",
+      "supporting_postings": 20,
+      "evidence": [
+        {
+          "job_id": "6001012042",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/6001012042?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T05:35:34Z"
+        },
+        {
+          "job_id": "6000995570",
+          "title": "Staff Software Engineer",
+          "company": "Visa",
+          "url": "https://www.adzuna.com/details/6000995570?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T05:27:52Z"
+        },
+        {
+          "job_id": "6000935031",
+          "title": "Sr. Software Development Engineer, Agentic AI",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/land/ad/6000935031?se=7ME-Mh_28RGMPLAtI2LX9g&utm_medium=api&utm_source=28df81ef&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2",
+          "posted": "2026-12-12T03:50:27Z"
+        },
+        {
+          "job_id": "6000673483",
+          "title": "Senior Software Engineer I, Product Partnerships",
+          "company": "Braze",
+          "url": "https://www.adzuna.com/details/6000673483?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T01:00:20Z"
+        },
+        {
+          "job_id": "6000565408",
+          "title": "Java Developer",
+          "company": "Confidential",
+          "url": "https://www.adzuna.com/details/6000565408?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-11T23:01:24Z"
+        }
+      ],
+      "caveat": null
+    },
+    {
+      "fact_id": "F_SKILL_1",
+      "finding": "Java is mentioned in 5 of 52 postings.",
+      "confidence": "Medium",
+      "supporting_postings": 5,
+      "evidence": [
+        {
+          "job_id": "6000565408",
+          "title": "Java Developer",
+          "company": "Confidential",
+          "url": "https://www.adzuna.com/details/6000565408?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-11T23:01:24Z"
+        },
+        {
+          "job_id": "6000301951",
+          "title": "Principal Java Full Stack Engineer",
+          "company": "QUANTUM TECHNOLOGIES LLC",
+          "url": "https://www.adzuna.com/land/ad/6000301951?se=7ME-Mh_28RGMPLAtI2LX9g&utm_medium=api&utm_source=28df81ef&v=3D0F65888FE918B9307CBB318F003F8105D2810B",
+          "posted": "2026-12-11T17:45:31Z"
+        },
+        {
+          "job_id": "6000572631",
+          "title": "Java Developer",
+          "company": "Compunnel",
+          "url": "https://www.adzuna.com/details/6000572631?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-11T23:02:33Z"
+        },
+        {
+          "job_id": "5997954689",
+          "title": "Senior Full Stack Java Engineer",
+          "company": "Tektend LLC",
+          "url": "https://www.adzuna.com/details/5997954689?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-10T09:19:36Z"
+        },
+        {
+          "job_id": "5999247465",
+          "title": "Staff Software Engineer Java/Backend/AI/Dispute Platform",
+          "company": "Visa",
+          "url": "https://www.adzuna.com/details/5999247465?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-11T03:19:27Z"
+        }
+      ],
+      "caveat": "Counts are a lower bound: only description snippets are available."
+    },
+    {
+      "fact_id": "F_SENIORITY",
+      "finding": "26 of 52 postings are senior-level by job title.",
+      "confidence": "High",
+      "supporting_postings": 26,
+      "evidence": [
+        {
+          "job_id": "6000995570",
+          "title": "Staff Software Engineer",
+          "company": "Visa",
+          "url": "https://www.adzuna.com/details/6000995570?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T05:27:52Z"
+        },
+        {
+          "job_id": "6000935031",
+          "title": "Sr. Software Development Engineer, Agentic AI",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/land/ad/6000935031?se=7ME-Mh_28RGMPLAtI2LX9g&utm_medium=api&utm_source=28df81ef&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2",
+          "posted": "2026-12-12T03:50:27Z"
+        },
+        {
+          "job_id": "6000673483",
+          "title": "Senior Software Engineer I, Product Partnerships",
+          "company": "Braze",
+          "url": "https://www.adzuna.com/details/6000673483?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T01:00:20Z"
+        },
+        {
+          "job_id": "6000646528",
+          "title": "Staff Software Engineer, Enterprise Infrastructure",
+          "company": "T1 Energy",
+          "url": "https://www.adzuna.com/details/6000646528?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T00:07:38Z"
+        },
+        {
+          "job_id": "6000450672",
+          "title": "Senior Software Engineer (.NET C# and SQL)",
+          "company": "Fathom Management LLC",
+          "url": "https://www.adzuna.com/details/6000450672?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-11T20:19:08Z"
+        }
+      ],
+      "caveat": "Seniority is inferred from title words only."
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "low": 152675,
+      "high": 193700,
+      "currency": "USD",
+      "basis": "middle 50% of employer-stated salaries"
+    },
+    "skills_to_emphasize": [
+      "Java",
+      ".NET",
+      "Microservices",
+      "Python",
+      "React"
+    ],
+    "explanation": "The recommended title matches current employer demand, and the salary band aligns with the middle 50% of employer-stated salaries from the market data. Including Java, .NET, and Microservices covers the key technical skills mentioned in the job postings."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Demand is high (about 732 relevant postings estimated from 1,056 Adzuna matches, 39 employers in the sample), so employers compete for the same candidates.",
+    "signals": {
+      "relevant_postings": 52,
+      "adzuna_postings_for_role": 1056,
+      "relevance_rate_pct": 69.3,
+      "estimated_relevant_market_postings": 732,
+      "recent_share_pct": 96.2,
+      "distinct_employers": 39
+    },
+    "assumptions": [
+      "Job-posting counts measure employer demand, not the number of available candidates.",
+      "Adzuna's posting count is scaled by the share of fetched postings that passed the relevance filter.",
+      "Rules: <10 relevant postings = Hard to fill; >= 200 estimated relevant postings for the role or >= 60% recent postings from >= 20 employers = Competitive; otherwise Favourable."
+    ]
+  },
+  "run_notes": {
+    "request_id": "aad4a38cf325",
+    "generated_at": "2026-12-12 11:28 UTC",
+    "original_request": "Find Engineer jobs in Texas",
+    "clarification_questions": [
+      "What specific type of engineer are you looking for, such as software, mechanical, or civil?",
+      "Do you want to search across all of Texas, or a specific city within Texas?"
+    ],
+    "clarification_answers": [
+      {
+        "question": "What specific type of engineer are you looking for, such as software, mechanical, or civil?",
+        "answer": "Software Engineer"
+      },
+      {
+        "question": "Do you want to search across all of Texas, or a specific city within Texas?",
+        "answer": "Austin"
+      }
+    ],
+    "search_titles": [
+      "Software Engineer",
+      "Software Developer",
+      "Full Stack Engineer",
+      "Backend Engineer",
+      "Frontend Engineer"
+    ],
+    "search_locations": [
+      "Austin"
+    ],
+    "api_searches": 5,
+    "api_results_fetched": 96,
+    "duplicates_removed": 21,
+    "off_target_removed": 23,
+    "unique_postings_analysed": 52,
+    "batches": 1,
+    "broadening_retries": 0,
+    "broadening_reasons": [],
+    "assumptions": [
+      "Location scope is Austin, Texas as specified by the user.",
+      "Role is Software Engineer as specified by the user.",
+      "Adzuna does not state a pay period; values in a plausible annual range were treated as annual.",
+      "Each posting's salary is the midpoint of its stated range.",
+      "Job-posting counts measure employer demand, not the number of available candidates.",
+      "Adzuna's posting count is scaled by the share of fetched postings that passed the relevance filter.",
+      "Rules: <10 relevant postings = Hard to fill; >= 200 estimated relevant postings for the role or >= 60% recent postings from >= 20 employers = Competitive; otherwise Favourable."
+    ],
+    "confidence_rules": [
+      "High: supported by at least 30 postings; Medium: 10-29; Low: fewer than 10.",
+      "Compensation: one level lower if based on Adzuna-predicted salaries or if under 20% of postings disclose pay.",
+      "Skills: capped at Medium because the jobs API returns only description snippets.",
+      "Work mode: one level lower if most postings don't state a work mode.",
+      "Confidence is computed by code from these rules; the language model cannot set it."
+    ],
+    "data_limitations": [
+      "Adzuna returns only a description snippet, so skill counts are a lower bound.",
+      "Job postings show employer demand; they do not measure the number of available candidates.",
+      "Adzuna does not provide salary currency or pay period; currency follows the country."
+    ],
+    "errors": [],
+    "warnings": [],
+    "brief_source": "llm"
+  }
+}

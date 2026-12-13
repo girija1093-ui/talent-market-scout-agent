@@ -1,5 +1,5 @@
 """
-app.py - Streamlit UI for the Joveo Talent Market Scout Agent.
+app.py - Streamlit UI for the Talent Market Scout Agent.
 
 Run:  streamlit run app.py
 
@@ -29,7 +29,7 @@ from langgraph.types import Command
 from config import setup_logging
 from state import initial_state
 
-st.set_page_config(page_title="Joveo Talent Market Scout Agent", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Talent Market Scout Agent", page_icon="📊", layout="wide")
 setup_logging()
 
 # Chart tokens (dataviz reference palette): one series -> one hue. Axis/grid colours are left
@@ -137,7 +137,7 @@ def password_gate() -> None:
     expected = os.getenv("APP_PASSWORD", "")
     if not expected or st.session_state.get("authenticated"):
         return
-    st.title("Joveo Talent Market Scout Agent")
+    st.title("Talent Market Scout Agent")
     with st.form("login"):
         entered = st.text_input("Access password", type="password")
         ok = st.form_submit_button("Enter")
@@ -156,7 +156,7 @@ password_gate()
 init_session()
 ss = st.session_state
 
-st.title("Joveo Talent Market Scout Agent")
+st.title("Talent Market Scout Agent")
 st.caption(
     "Describe a hiring need. The agent asks if something is unclear, searches real job postings (Adzuna), "
     "analyses demand, pay and skills in Python, and writes an evidence-backed brief. "

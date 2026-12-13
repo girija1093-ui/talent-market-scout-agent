@@ -1,7 +1,7 @@
 """
 utils/salary.py - compensation statistics, computed in Python (pandas), never by the LLM.
 
-Rules (from the assessment + what live Adzuna data showed):
+Rules (from the design goals + what live Adzuna data showed):
   1. Missing salary is EXCLUDED, never treated as 0.
   2. Employer-stated and Adzuna-PREDICTED salaries are kept apart. Predicted values
      (salary_is_predicted = true, often min == max) are Adzuna's estimate, not an offer.

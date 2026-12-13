@@ -1,0 +1,446 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "country_code": "in",
+  "seniority": "any",
+  "work_mode": "any",
+  "summary": "In Bangalore, 38 unique relevant postings were found in the last 30 days for Data Analyst roles, with 33 of them posted in the last 14 days. The hiring outlook is competitive as employers compete for the same candidates across 35 distinct employers.",
+  "demand": {
+    "unique_relevant_postings": 38,
+    "recency": {
+      "last 14 days": 33,
+      "15-30 days": 5
+    },
+    "postings_by_week": {
+      "2026-11-09": 2,
+      "2026-11-16": 3,
+      "2026-11-30": 16,
+      "2026-12-07": 17
+    },
+    "top_employers": [
+      {
+        "employer": "BlackRock",
+        "postings": 2
+      },
+      {
+        "employer": "Euromonitor",
+        "postings": 2
+      },
+      {
+        "employer": "Eurofins GSC IT DC",
+        "postings": 2
+      },
+      {
+        "employer": "Labcorp",
+        "postings": 1
+      },
+      {
+        "employer": "Kyndryl",
+        "postings": 1
+      },
+      {
+        "employer": "Insight Global",
+        "postings": 1
+      },
+      {
+        "employer": "Azira",
+        "postings": 1
+      },
+      {
+        "employer": "Scripbox",
+        "postings": 1
+      },
+      {
+        "employer": "Resmed",
+        "postings": 1
+      },
+      {
+        "employer": "Smiths Detection",
+        "postings": 1
+      }
+    ],
+    "distinct_employers": 35,
+    "top_titles": [
+      {
+        "title": "Senior Data Analyst",
+        "postings": 7
+      },
+      {
+        "title": "Data Analyst",
+        "postings": 5
+      },
+      {
+        "title": "Senior Analyst, Data Automation",
+        "postings": 3
+      },
+      {
+        "title": "Analyst, Data Management",
+        "postings": 2
+      },
+      {
+        "title": "Clinical Data Analyst II",
+        "postings": 1
+      },
+      {
+        "title": "GIS Analyst - Data Solutions",
+        "postings": 1
+      },
+      {
+        "title": "Technical Business Analyst – Data & Digital",
+        "postings": 1
+      },
+      {
+        "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+        "postings": 1
+      },
+      {
+        "title": "Senior Data Governance Analyst",
+        "postings": 1
+      },
+      {
+        "title": "(Senior) Data Analyst",
+        "postings": 1
+      }
+    ],
+    "work_modes": {
+      "not stated": 37,
+      "onsite": 1
+    },
+    "confidence": "High"
+  },
+  "compensation": {
+    "basis": null,
+    "currency": "INR",
+    "pay_period": "annual",
+    "median": null,
+    "p25": null,
+    "p75": null,
+    "lowest_midpoint": null,
+    "highest_midpoint": null,
+    "salary_records_used": 0,
+    "employer_stated_records": 4,
+    "predicted_records": 0,
+    "disclosure_pct": 10.5,
+    "confidence": "Low",
+    "notes": [
+      "Too few salaries for reliable statistics (employer-stated n=4, predicted n=0; minimum 5)."
+    ]
+  },
+  "skills": {
+    "postings_analysed": 38,
+    "postings_with_description": 38,
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "count": 4,
+        "pct": 10.5,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000805227",
+          "5998119869",
+          "5996767200",
+          "5993596793"
+        ]
+      },
+      {
+        "skill": "Python",
+        "count": 3,
+        "pct": 7.9,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000805227",
+          "5998119869",
+          "5993596793"
+        ]
+      },
+      {
+        "skill": "Data Modeling",
+        "count": 2,
+        "pct": 5.3,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000805227",
+          "5996767200"
+        ]
+      },
+      {
+        "skill": "Data Visualization",
+        "count": 2,
+        "pct": 5.3,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5997996462",
+          "5996767200"
+        ]
+      },
+      {
+        "skill": "Spark",
+        "count": 2,
+        "pct": 5.3,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "6000805227",
+          "5998119869"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "count": 1,
+        "pct": 2.6,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5998119869"
+        ]
+      },
+      {
+        "skill": "Azure",
+        "count": 1,
+        "pct": 2.6,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5967974292"
+        ]
+      },
+      {
+        "skill": "ETL",
+        "count": 1,
+        "pct": 2.6,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5993596793"
+        ]
+      },
+      {
+        "skill": "Power BI",
+        "count": 1,
+        "pct": 2.6,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5996767200"
+        ]
+      },
+      {
+        "skill": "Salesforce",
+        "count": 1,
+        "pct": 2.6,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5996255177"
+        ]
+      },
+      {
+        "skill": "Statistics",
+        "count": 1,
+        "pct": 2.6,
+        "method": "dictionary match",
+        "evidence_job_ids": [
+          "5963084588"
+        ]
+      }
+    ],
+    "model_suggested_skills": [],
+    "confidence": "Medium"
+  },
+  "insights": [
+    {
+      "fact_id": "F_VOLUME",
+      "finding": "There were 38 unique relevant postings found in Bangalore in the last 30 days, and 33 of them were posted in the last 14 days.",
+      "confidence": "High",
+      "supporting_postings": 38,
+      "evidence": [
+        {
+          "job_id": "6000805333",
+          "title": "Clinical Data Analyst II",
+          "company": "Labcorp",
+          "url": "https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T12:46:18Z"
+        },
+        {
+          "job_id": "6000805227",
+          "title": "Data Analyst",
+          "company": "Kyndryl",
+          "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T12:46:17Z"
+        },
+        {
+          "job_id": "6000804540",
+          "title": "Data Analyst",
+          "company": "Insight Global",
+          "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T12:46:12Z"
+        },
+        {
+          "job_id": "5999171090",
+          "title": "Analyst, Data Management",
+          "company": "BlackRock",
+          "url": "https://www.adzuna.in/details/5999171090?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-11T12:44:27Z"
+        },
+        {
+          "job_id": "5998119869",
+          "title": "GIS Analyst - Data Solutions",
+          "company": "Azira",
+          "url": "https://www.adzuna.in/details/5998119869?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-10T22:22:50Z"
+        }
+      ],
+      "caveat": "Posting counts reflect employer demand, not candidate supply."
+    },
+    {
+      "fact_id": "F_SKILL_1",
+      "finding": "SQL is mentioned in 4 of 38 postings.",
+      "confidence": "Medium",
+      "supporting_postings": 4,
+      "evidence": [
+        {
+          "job_id": "6000805227",
+          "title": "Data Analyst",
+          "company": "Kyndryl",
+          "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T12:46:17Z"
+        },
+        {
+          "job_id": "5998119869",
+          "title": "GIS Analyst - Data Solutions",
+          "company": "Azira",
+          "url": "https://www.adzuna.in/details/5998119869?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-10T22:22:50Z"
+        },
+        {
+          "job_id": "5996767200",
+          "title": "Senior Data Analyst",
+          "company": "Smiths Detection",
+          "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-10T07:20:23Z"
+        },
+        {
+          "job_id": "5993596793",
+          "title": "Data Operation Analyst",
+          "company": "Acme Services Private Limited",
+          "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-08T00:28:53Z"
+        }
+      ],
+      "caveat": "Counts are a lower bound: only description snippets are available."
+    },
+    {
+      "fact_id": "F_SKILL_2",
+      "finding": "Python is mentioned in 3 of 38 postings.",
+      "confidence": "Medium",
+      "supporting_postings": 3,
+      "evidence": [
+        {
+          "job_id": "6000805227",
+          "title": "Data Analyst",
+          "company": "Kyndryl",
+          "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-12T12:46:17Z"
+        },
+        {
+          "job_id": "5998119869",
+          "title": "GIS Analyst - Data Solutions",
+          "company": "Azira",
+          "url": "https://www.adzuna.in/details/5998119869?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-10T22:22:50Z"
+        },
+        {
+          "job_id": "5993596793",
+          "title": "Data Operation Analyst",
+          "company": "Acme Services Private Limited",
+          "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=28df81ef",
+          "posted": "2026-12-08T00:28:53Z"
+        }
+      ],
+      "caveat": "Counts are a lower bound: only description snippets are available."
+    },
+    {
+      "fact_id": "F_DISCLOSURE",
+      "finding": "Only 4 of 38 postings state a salary.",
+      "confidence": "High",
+      "supporting_postings": 38,
+      "evidence": [],
+      "caveat": "Postings that publish pay may not be representative of all postings."
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": null,
+    "skills_to_emphasize": [
+      "SQL",
+      "Python",
+      "Data Modeling",
+      "Data Visualization",
+      "Spark"
+    ],
+    "explanation": "The recommended title of Data Analyst aligns with the active market demand, while the salary band is set to none because only 4 of 38 postings state a salary. The selected skills incorporate top technical requirements such as SQL and Python found in the current postings."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "86.8% of postings are from the last 14 days across 35 employers, so employers compete for the same candidates.",
+    "signals": {
+      "relevant_postings": 38,
+      "adzuna_postings_for_role": 212,
+      "relevance_rate_pct": 29.0,
+      "estimated_relevant_market_postings": 61,
+      "recent_share_pct": 86.8,
+      "distinct_employers": 35
+    },
+    "assumptions": [
+      "Job-posting counts measure employer demand, not the number of available candidates.",
+      "Adzuna's posting count is scaled by the share of fetched postings that passed the relevance filter.",
+      "Rules: <10 relevant postings = Hard to fill; >= 200 estimated relevant postings for the role or >= 60% recent postings from >= 20 employers = Competitive; otherwise Favourable."
+    ]
+  },
+  "run_notes": {
+    "request_id": "49dfc98ecc9d",
+    "generated_at": "2026-12-12 11:28 UTC",
+    "original_request": "Find the talent market for Data Analysts in Bangalore, India",
+    "clarification_questions": [],
+    "clarification_answers": [],
+    "search_titles": [
+      "Data Analyst",
+      "Business Data Analyst",
+      "Junior Data Analyst",
+      "Senior Data Analyst"
+    ],
+    "search_locations": [
+      "Bangalore"
+    ],
+    "api_searches": 6,
+    "api_results_fetched": 229,
+    "duplicates_removed": 98,
+    "off_target_removed": 93,
+    "unique_postings_analysed": 38,
+    "batches": 1,
+    "broadening_retries": 1,
+    "broadening_reasons": [
+      "Retry 1: only 21 relevant postings (< 30), so fetched deeper: 2 search(es) were cut off at 25 results while more were available, so the per-title limit was raised to 100."
+    ],
+    "assumptions": [
+      "Seniority is assumed to be 'any' as it was not specified.",
+      "Work mode is assumed to be 'any' as it was not specified.",
+      "Currency not specified; using INR for India.",
+      "Adzuna does not state a pay period; values in a plausible annual range were treated as annual.",
+      "Each posting's salary is the midpoint of its stated range.",
+      "Job-posting counts measure employer demand, not the number of available candidates.",
+      "Adzuna's posting count is scaled by the share of fetched postings that passed the relevance filter.",
+      "Rules: <10 relevant postings = Hard to fill; >= 200 estimated relevant postings for the role or >= 60% recent postings from >= 20 employers = Competitive; otherwise Favourable."
+    ],
+    "confidence_rules": [
+      "High: supported by at least 30 postings; Medium: 10-29; Low: fewer than 10.",
+      "Compensation: one level lower if based on Adzuna-predicted salaries or if under 20% of postings disclose pay.",
+      "Skills: capped at Medium because the jobs API returns only description snippets.",
+      "Work mode: one level lower if most postings don't state a work mode.",
+      "Confidence is computed by code from these rules; the language model cannot set it."
+    ],
+    "data_limitations": [
+      "Adzuna returns only a description snippet, so skill counts are a lower bound.",
+      "Too few salaries for reliable statistics (employer-stated n=4, predicted n=0; minimum 5).",
+      "Job postings show employer demand; they do not measure the number of available candidates.",
+      "Adzuna does not provide salary currency or pay period; currency follows the country."
+    ],
+    "errors": [],
+    "warnings": [],
+    "brief_source": "llm"
+  }
+}

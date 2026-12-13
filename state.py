@@ -24,7 +24,7 @@ import operator
 from typing import Annotated, Any, TypedDict
 
 MAX_CLARIFICATION_ROUNDS = 2  # stop asking after this many pauses (prevents infinite loops)
-MAX_SEARCH_RETRIES = 2        # broaden the search at most this many times (assessment rule)
+MAX_SEARCH_RETRIES = 2        # broaden the search at most this many times (prevents endless loops)
 MIN_RELEVANT_POSTINGS = 30    # "enough postings" threshold; also the High-confidence sample size later
 
 

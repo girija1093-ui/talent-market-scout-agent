@@ -33,7 +33,7 @@ from utils.skills import SKILL_ALIASES, count_skills, extract_skills, skill_patt
 
 logger = logging.getLogger(__name__)
 
-BATCH_THRESHOLD = 200   # assessment: batch when more than 200 postings
+BATCH_THRESHOLD = 200   # analyse in batches when there are more than 200 postings
 BATCH_SIZE = 100
 SNIPPET_CHARS = 300     # per posting sent to the LLM
 MIN_LLM_SKILL_POSTINGS = 2
